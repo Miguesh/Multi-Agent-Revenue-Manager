@@ -1,0 +1,4 @@
+Alembic migrations for the revenue manager persistence adapter.
+
+The database URL is loaded from ``REVENUE_MANAGER_DATABASE_URL`` through the
+application settings; the placeholder in ``alembic.ini`` is only a fallback.

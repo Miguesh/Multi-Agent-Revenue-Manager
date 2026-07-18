@@ -1,0 +1,48 @@
+{
+  "tenant_id": "demo-retail-tenant",
+  "product": {
+    "product_id": "SKU-COFFEE-1KG",
+    "name": "Premium whole-bean coffee, 1 kg",
+    "category": "grocery/coffee",
+    "currency": "USD",
+    "current_price": 24.99,
+    "unit_cost": 12.4
+  },
+  "constraints": {
+    "floor_price": 20.0,
+    "ceiling_price": 29.0,
+    "minimum_margin_rate": 0.35,
+    "max_price_change_rate": 0.1,
+    "price_increment": 0.01,
+    "require_human_approval": true
+  },
+  "demand_history": [
+    {"observed_at": "2026-07-11T00:00:00Z", "price": 22.99, "units_sold": 135},
+    {"observed_at": "2026-07-12T00:00:00Z", "price": 23.49, "units_sold": 130},
+    {"observed_at": "2026-07-13T00:00:00Z", "price": 23.99, "units_sold": 125},
+    {"observed_at": "2026-07-14T00:00:00Z", "price": 24.49, "units_sold": 120},
+    {"observed_at": "2026-07-15T00:00:00Z", "price": 24.99, "units_sold": 116},
+    {"observed_at": "2026-07-16T00:00:00Z", "price": 25.49, "units_sold": 110},
+    {"observed_at": "2026-07-17T00:00:00Z", "price": 25.99, "units_sold": 104}
+  ],
+  "market_signals": [
+    {"name": "Premium coffee category demand", "impact_score": 0.15, "confidence": 0.65}
+  ],
+  "competitor_prices": [
+    {"competitor": "Comparable A", "price": 23.49, "observed_at": "2026-07-18T12:00:00Z"},
+    {"competitor": "Comparable B", "price": 25.5, "observed_at": "2026-07-18T12:00:00Z"},
+    {"competitor": "Comparable C", "price": 27.0, "observed_at": "2026-07-18T12:00:00Z"}
+  ],
+  "reviews": [
+    {"rating": 5, "text": "Consistent quality and freshness.", "observed_at": "2026-07-10T12:00:00Z"},
+    {"rating": 4, "text": "Good value for a premium roast.", "observed_at": "2026-07-12T12:00:00Z"},
+    {"rating": 3, "text": "Quality is good, but the price matters.", "observed_at": "2026-07-15T12:00:00Z"}
+  ],
+  "metadata": {
+    "region": "US-NORTHEAST",
+    "sales_channel": "direct-to-consumer",
+    "planning_horizon_days": 30,
+    "objective": "contribution_margin",
+    "notes": "Preserve the premium position and flag weak evidence."
+  }
+}
