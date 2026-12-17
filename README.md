@@ -1,5 +1,8 @@
 # Multi-Agent Revenue Manager
 
+[![CI](https://github.com/Miguesh/Multi-Agent-Revenue-Manager/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Miguesh/Multi-Agent-Revenue-Manager/actions/workflows/ci.yml)
+[![MIT license](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
+
 A production-oriented reference service for generating explainable pricing recommendations with
 specialized AI agents. FastAPI exposes the workflow, LangGraph coordinates it, Pydantic defines
 every boundary, and PostgreSQL provides durable workflow memory. Recommendations are advisory:
@@ -200,3 +203,9 @@ Pricing output is decision support. It must include evidence, uncertainty, const
 review requirement. Do not connect the service directly to a production price-write endpoint
 without a new, explicitly reviewed ADR, authorization design, audit trail, rollback mechanism, and
 business approval workflow.
+
+## License and example data
+
+The original code, documentation, and [synthetic optimization request](examples/optimization_request.json)
+are available under the [MIT License](LICENSE). Dependencies and provider services retain their
+own terms.
